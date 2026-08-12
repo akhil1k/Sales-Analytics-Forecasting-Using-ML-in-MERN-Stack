@@ -1,4 +1,4 @@
-# Sales Trend & Forecasting Using ML in MERN Stack
+# Sales-Analytics-&-Forecasting-Using-ML-in-MERN-Stack
 
 ## Abstract
 
